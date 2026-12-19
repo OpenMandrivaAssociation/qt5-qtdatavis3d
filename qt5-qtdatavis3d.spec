@@ -12,12 +12,12 @@ Release: 0.%{beta}.1
 %else
 %define qttarballdir qtdatavis3d-everywhere-opensource-src-%{version}
 Source0: http://download.qt.io/archive/qt/%(echo %{version}|cut -d. -f1-2)/%{version}/submodules/%{qttarballdir}.tar.xz
-Release: 1
+Release: 2
 %endif
 # From KDE
 # [currently no patches]
 Summary: Qt 3D data visualization library
-URL: https://github.com/qtproject/qtnetworkauth
+URL: https://www.qt.io/
 License: LGPL-2.1-with-Qt-Company-Qt-exception-1.1 or LGPL-3.0-with-Qt-Company-Qt-exception-1.1
 Group: System/Libraries
 BuildRequires: qmake5
